@@ -57,8 +57,8 @@ _Content authored by the community and packaged here for convenience. License an
 ## Retired
 | Name | Subdir | Retired | Reason | Download |
 |---|---|---|---|---|
-| synology-diskstation-managementpack.zip | management-packs | 2026-07-07 | stale: no source release manifest | [Download](retired/management-packs/synology-diskstation-managementpack.zip) |
-| unifi-controller-managementpack.zip | management-packs | 2026-07-07 | stale: no source release manifest | [Download](retired/management-packs/unifi-controller-managementpack.zip) |
+| synology-diskstation-managementpack.zip | management-packs | 2026-06-11 | stale: no source release manifest | [Download](retired/management-packs/synology-diskstation-managementpack.zip) |
+| unifi-controller-managementpack.zip | management-packs | 2026-06-11 | stale: no source release manifest | [Download](retired/management-packs/unifi-controller-managementpack.zip) |
 | unifi-network-integration-managementpack.zip | management-packs | 2026-05-20 | stale: no source release manifest | [Download](retired/management-packs/unifi-network-integration-managementpack.zip) |
 | idps-planner.zip | ThirdPartyContent/dashboards | 2026-04-28 | stale: no source release manifest | [Download](retired/ThirdPartyContent/dashboards/idps-planner.zip) |
 <!-- AUTO:END -->
